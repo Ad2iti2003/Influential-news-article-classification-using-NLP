@@ -159,18 +159,14 @@ hr { border-color: var(--border) !important; }
 # ── SIDEBAR ──────────────────────────────────────────────────────────────
 with st.sidebar:
     st.markdown("""
-    <div style='padding:1rem 0 2rem 0;'>
-        <div style='font-family:var(--font-mono);color:var(--accent);
-                    font-size:0.7rem;letter-spacing:0.2em;margin-bottom:4px;'>
-            FINAL YEAR PROJECT
-        </div>
+       <div style='padding:1rem 0 2rem 0;'>
         <div style='font-family:"Playfair Display",serif;font-size:1.5rem;
                     font-weight:900;line-height:1.1;'>
-            NewsIQ
+            Influential News Classifier & Ranking
         </div>
         <div style='font-family:var(--font-mono);color:var(--text-muted);
                     font-size:0.7rem;margin-top:4px;'>
-            Influential News Classifier
+            made by Aditi
         </div>
     </div>
     """, unsafe_allow_html=True)

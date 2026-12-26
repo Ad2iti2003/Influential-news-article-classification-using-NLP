@@ -17,3 +17,7 @@ __pycache__/
 
 # VS Code
 .vscode/
+
+# Node / React
+node_modules/
+frontend/dist/

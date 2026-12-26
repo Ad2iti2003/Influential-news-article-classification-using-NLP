@@ -1,0 +1,12 @@
+{
+  "name": "influential-news-classifier",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Influential News Article Classification & Ranking System (React + Node.js + NLP/ML)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}
