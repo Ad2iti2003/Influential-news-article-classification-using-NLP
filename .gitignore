@@ -9,6 +9,7 @@ data/
 models/
 
 # Python
+.venv/
 __pycache__/
 *.pyc
 
@@ -21,3 +22,6 @@ __pycache__/
 # Node / React
 node_modules/
 frontend/dist/
+
+# Netlify
+.netlify
